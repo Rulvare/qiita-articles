@@ -3,7 +3,7 @@
 状態は「未着手」「下書き中(ブランチ名)」「公開済み(日付)」のどれか。
 実際に解いた問題が元の題材だけを載せる。記事の中身は問題の解き方。自作品の紹介は末尾の数行だけ。
 
-1. Unity 6.5以降で GetInstanceID() がコンパイルエラーになる件と、EntityIdへの移行 — 下書き中(draft/unity-getinstanceid-entityid)
+1. Unity 6.5以降で GetInstanceID() がコンパイルエラーになる件と、EntityIdへの移行 — 公開済み(2026-12-21)
    - 元の体験: 点検ツールの作成中、わざと罠を入れたサンプルが6.5以降でコンパイルエラーになり、.cs.txt の形で同梱した。
 2. Domain Reloadを無効にしたとき、staticな状態が残って壊れる件の対策 — 未着手
    - 元の体験: 6.6以降はDomain Reload無効への対応が求められ、staticな可変状態を持たない・[SerializeField]・EditorApplication.delayCall を使う形で作った。
