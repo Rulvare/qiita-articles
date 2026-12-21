@@ -3,14 +3,16 @@ title: Unity 6.5で GetInstanceID() がコンパイルエラーになる原因�
 tags:
   - Unity
   - Unity6
-  - CSharp
+  - C#
   - EntityId
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-21T09:34:11+09:00'
+id: 24a199381d9ea46c15a9
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ## 症状
