@@ -5,7 +5,7 @@
 
 1. Unity 6.5以降で GetInstanceID() がコンパイルエラーになる件と、EntityIdへの移行 — 公開済み(2026-12-21)
    - 元の体験: 点検ツールの作成中、わざと罠を入れたサンプルが6.5以降でコンパイルエラーになり、.cs.txt の形で同梱した。
-2. Domain Reloadを無効にしたとき、staticな状態が残って壊れる件の対策 — 未着手
+2. Domain Reloadを無効にしたとき、staticな状態が残って壊れる件の対策 — 下書き中(draft/unity-domain-reload-static-reset)
    - 元の体験: 6.6以降はDomain Reload無効への対応が求められ、staticな可変状態を持たない・[SerializeField]・EditorApplication.delayCall を使う形で作った。
 3. Unityを起動せずに、UnityのC#コードをコンパイル確認する方法(.NET SDK+自作スタブ、-warnaserror) — 未着手
    - 元の体験: クラウド環境でUnityなしに、警告をエラー扱いでコンパイルを通した。限界(スタブと実APIの食い違い)も書く。
